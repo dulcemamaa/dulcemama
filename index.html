@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dulce Mamá</title>
+  <meta name="description" content="Tortas, cheesecakes, pies y kuchen hechos en casa. Reserva en línea con retiro o delivery.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23A8325A'/%3E%3Cpath d='M14 40h36v10H14zM18 30h28v10H18z' fill='%23fff'/%3E%3Ccircle cx='32' cy='22' r='5' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="estilos.css?v=26">
+  <!-- Los archivos que se editan: -->
+  <script src="config.js?v=26"></script>
+  <script src="productos.js?v=26"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" id="cabecera">
+    <div class="contenedor cabecera-in">
+      <a href="#/" class="logo" id="logo"></a>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#/" data-ruta="inicio">Inicio</a>
+        <a href="#/hoy" data-ruta="hoy" id="menu-hoy" class="menu-hoy" hidden><i aria-hidden="true"></i>Disponible hoy</a>
+        <a href="#/catalogo" data-ruta="catalogo">Catálogo</a>
+        <a href="#/eventos" data-ruta="eventos" id="menu-eventos" hidden>Eventos</a>
+        <a href="#/nosotros" data-ruta="nosotros">Nosotros</a>
+        <a href="#/ubicacion" data-ruta="ubicacion">Ubicación</a>
+      </nav>
+      <div class="cabecera-acciones">
+        <button class="boton-carrito" id="abrir-carrito" type="button" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 10.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          <span class="burbuja" id="contador" hidden>0</span>
+        </button>
+        <button class="boton-menu" id="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1"></main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <!-- Carrito lateral -->
+  <div class="capa" id="capa-carrito" hidden>
+    <aside class="carrito" role="dialog" aria-modal="true" aria-labelledby="carrito-titulo">
+      <div class="carrito-cabeza">
+        <h2 id="carrito-titulo">Tu pedido</h2>
+        <button class="icono" type="button" data-cerrar aria-label="Cerrar carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="carrito-cuerpo" id="carrito-cuerpo"></div>
+      <div class="carrito-pie" id="carrito-pie"></div>
+    </aside>
+  </div>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=26"></script>
+</body>
+</html>
